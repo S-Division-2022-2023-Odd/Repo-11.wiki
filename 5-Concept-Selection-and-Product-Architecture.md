@@ -67,7 +67,7 @@ SL. No. | Subsystem
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-Initilization of control unit | Data entering | Processing
+Interaction | Data entering | Processing
 -- | -- | --
 Spatial | yes | yes
 Data | no | no
@@ -77,3 +77,34 @@ Material | no | yes
 </body>
 </html>
 
+
+
+# Data entering unit
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+Interaction | Initilization of control unit | Processing unit
+-- | -- | --
+Spatial | yes | yes
+Data | no | yes
+Material | no | no
+
+<!--EndFragment-->
+</body>
+</html>
+
+# Processing unit
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+Processing unit | Initilization of control unit | Data entering unit
+-- | -- | --
+Spatial | yes | yes
+Data | no | yes
+Material | yes | no
+
+<!--EndFragment-->
+</body>
+</html>
