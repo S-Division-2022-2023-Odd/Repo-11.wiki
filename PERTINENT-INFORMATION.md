@@ -30,7 +30,7 @@ Things used:
 7. Battery
 8. Wheels
 
-### Model:
+## Model:
 
 ![](https://content.instructables.com/FUB/34YI/JPADEQ8B/FUB34YIJPADEQ8B.jpg?auto=webp&frame=1&fit=bounds&md=905f1ebed34a89cc047e12e60084237e)
 
@@ -45,7 +45,7 @@ https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.hexefx.com%2Fdiy%2Futility
 
 
 
-## Working process:
+### Working process:
 Let us consider a wire , which has to be cut into several pieces according to prescribed length . The model is turned on , the current is passed to the 12V adapter and then it passes through Arduino . Arduino provides the signals to the model . it receives the signal coming from the Arduino and it proceeds according to the data entered .  Here the DC motor is used to bring the wire to the platform and the Servo motor is used to pull the string , which is tagged to the wire stripper .So the wire is been bought by DC motor to the platform and the Servo motor pulls the string and thus the wire stripper cuts the wire. 
 Reference modles:
 
@@ -73,7 +73,7 @@ https://i.ytimg.com/vi/Ixln9wI0_uQ/maxresdefault.jpg
 
 
 
-### Reference youtube links:
+#### Reference youtube links:
 1.	https://youtu.be/d7VzVV2itAo
 2.	https://youtu.be/WVnbbqSEDU0 
 3.	https://youtu.be/7AA9EE7dCyg 
