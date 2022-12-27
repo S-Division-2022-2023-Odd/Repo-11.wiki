@@ -13,9 +13,11 @@
 |11|Wether the machine indicates after work is done?|Yes.|||✔|
 |12|Maximum hour to work continue?|3 hours||✔||
 |13|What is the weitage of the machine?|3KG||✔||
+  
+  
+   
 
-
-
+  
 
 
 PROBLEM DEFINITION
