@@ -56,8 +56,8 @@ Total |   | 25 | -29 | 0 | 9
 SL. No. | Subsystem
 -- | --
 1 | Initilization of control unit
-2 | Data entering
-3 | Processing
+2 | Processing
+3 | End
 
 <!--EndFragment-->
 </body>
@@ -70,7 +70,7 @@ SL. No. | Subsystem
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-Interaction | Data entering | Processing
+Interaction | Processing | End
 -- | -- | --
 Spatial | yes | yes
 Data | no | no
@@ -82,7 +82,7 @@ Material | no | yes
 
 
 
-# Data entering unit
+# Processing
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
@@ -97,7 +97,7 @@ Material | no | no
 </body>
 </html>
 
-# Processing unit
+# End
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
