@@ -39,11 +39,13 @@ Total |   | 25 | -29 | 0 | 9
 
 # Selected Design
 
-![WhatsApp Image 2022-12-27 at 2 08 04 PM (1)](https://user-images.githubusercontent.com/120158668/209638396-fdbdc88d-5ba6-4f1f-ae4a-0f123505c31b.jpeg)
+![image](https://user-images.githubusercontent.com/120158511/213206629-5dfbe248-2da6-4b51-b1c9-0802451e5a21.png)
+
 
 # Funtion Clustering
 
-![WhatsApp Image 2022-12-27 at 2 24 07 PM (4)](https://user-images.githubusercontent.com/120158668/209644992-8b2a3a6c-084d-42ab-9a51-c5831d568196.jpeg)
+![image](https://user-images.githubusercontent.com/120158511/213206813-f531ced7-29d4-47b7-9b61-b2d9c6edb930.png)
+
 
 # Subsystem List
 <html>
