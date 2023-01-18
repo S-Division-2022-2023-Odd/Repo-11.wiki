@@ -87,7 +87,7 @@ Material | no | yes
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-Interaction | Initilization of control unit | Processing unit
+Interaction | Initilization of control unit | End
 -- | -- | --
 Spatial | yes | yes
 Data | no | yes
@@ -102,7 +102,7 @@ Material | no | no
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-Processing unit | Initilization of control unit | Data entering unit
+End | Initilization of control unit | Processing
 -- | -- | --
 Spatial | yes | yes
 Data | no | yes
